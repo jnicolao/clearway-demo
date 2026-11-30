@@ -1,0 +1,22 @@
+{
+  "name": "clearway-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clearway's synthetic trade-document generator, running in the browser.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs",
+    "test": "node scripts/build.mjs && node --test \"tests/*.test.mjs\"",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "3.10.1",
+    "pyodide": "314.0.8"
+  }
+}

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clearway: synthetic trade documents with exact ground truth</title>
+    <meta
+      name="description"
+      content="Generate a commercial invoice, packing list and bill of lading for one shipment, with a measured box for every field and labelled disagreements between them. Runs entirely in your browser."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      property="og:title"
+      content="Clearway: synthetic trade documents with exact ground truth"
+    />
+    <meta
+      property="og:description"
+      content="One shipment told three ways, with a measured box for every field and labelled disagreements between the documents. The generator runs in your browser."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="modulepreload" href="/engine.js" />
+    <link rel="modulepreload" href="/render.js" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap masthead-row">
+        <p class="brand">
+          <img src="/favicon.svg" alt="" width="22" height="22" />
+          Clearway
+        </p>
+        <nav aria-label="Project">
+          <a href="https://github.com/JNicolao/clearway">Source</a>
+          <a href="https://github.com/JNicolao/clearway/blob/main/docs/corpus-generator.md"
+            >How it works</a
+          >
+          <a href="https://github.com/JNicolao/clearway-demo">This page</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="intro">
+        <h1>Synthetic trade documents with exact ground truth</h1>
+        <p>
+          A bundle is one shipment told three ways: a commercial invoice, a packing list and a bill
+          of lading. Every field has a measured box, the disagreements between the documents are
+          planted and labelled, and the boxes stay on the ink when a page is scanned badly. Change a
+          setting and the generator runs here, in your browser.
+        </p>
+      </section>
+
+      <form class="controls card" id="controls" aria-label="Bundle settings">
+        <div class="control">
+          <label for="seed">Seed</label>
+          <div class="stepper">
+            <button type="button" id="seed-down" aria-label="Previous seed">
+              <span aria-hidden="true">&minus;</span>
+            </button>
+            <input
+              id="seed"
+              name="seed"
+              type="number"
+              inputmode="numeric"
+              min="0"
+              max="999999"
+              step="1"
+              value="92"
+            />
+            <button type="button" id="seed-up" aria-label="Next seed">
+              <span aria-hidden="true">+</span>
+            </button>
+          </div>
+        </div>
+
+        <fieldset class="control">
+          <legend>Discrepancies</legend>
+          <div class="segmented">
+            <label
+              ><input type="radio" name="defects" value="1" checked /><span>Planted</span></label
+            >
+            <label><input type="radio" name="defects" value="0" /><span>None</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="control">
+          <legend>Scan damage steps</legend>
+          <div class="segmented">
+            <label><input type="radio" name="damage" value="0" /><span>None</span></label>
+            <label><input type="radio" name="damage" value="1" /><span>1</span></label>
+            <label><input type="radio" name="damage" value="2" checked /><span>2</span></label>
+            <label><input type="radio" name="damage" value="3" /><span>3</span></label>
+            <label><input type="radio" name="damage" value="4" /><span>4</span></label>
+          </div>
+        </fieldset>
+
+        <div class="control control-range">
+          <label for="severity"
+            >Severity <output id="severity-value" for="severity">0.5</output></label
+          >
+          <input
+            id="severity"
+            name="severity"
+            type="range"
+            min="0.1"
+            max="1"
+            step="0.1"
+            value="0.5"
+          />
+        </div>
+
+        <button type="button" class="button" id="shuffle">Random seed</button>
+      </form>
+
+      <div class="status-row">
+        <p class="status" id="status" role="status">{{status}}</p>
+        <p class="engine" id="engine" data-state="idle">Python not loaded yet</p>
+      </div>
+
+      <div class="workspace" id="workspace">
+        <section class="viewer" aria-labelledby="viewer-heading">
+          <h2 id="viewer-heading" class="sr-only">Documents in this bundle</h2>
+          <div class="viewer-bar">
+            <div class="tabs" id="tabs" role="tablist" aria-label="Documents in this bundle">
+              {{tabs}}
+            </div>
+            <label class="toggle"><input type="checkbox" id="boxes" checked /> Field boxes</label>
+          </div>
+          <div
+            class="sheet"
+            id="sheet"
+            role="tabpanel"
+            tabindex="0"
+            aria-labelledby="tab-{{active}}"
+          >
+            {{sheet}}
+          </div>
+          <details class="fields card" id="fields">{{fields}}</details>
+        </section>
+
+        <aside class="panel" aria-label="Ground truth for this bundle">
+          <section class="card">
+            <h2>Planted discrepancies</h2>
+            <p class="hint">What the generator changed, recorded as it changed it.</p>
+            <ul class="discrepancies" id="discrepancies">
+              {{discrepancies}}
+            </ul>
+          </section>
+
+          <section class="card">
+            <h2>Scan damage</h2>
+            <p class="hint" id="damage-hint">{{damage-hint}}</p>
+            <ul class="chips" id="damage">
+              {{damage}}
+            </ul>
+          </section>
+
+          <section class="card">
+            <h2>From a terminal</h2>
+            <p class="hint">The command that made this bundle.</p>
+            <pre class="command"><code id="command">{{command}}</code></pre>
+            <button type="button" class="button button-quiet" id="copy">Copy</button>
+          </section>
+
+          <details class="card truth">
+            <summary>shipment.json, the truth</summary>
+            <p class="hint">Written unmodified. Discrepancies live in the documents, never here.</p>
+            <pre id="truth" tabindex="0">{{truth}}</pre>
+          </details>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="wrap footer">
+      <p>
+        Built by <a href="https://jnicolao.com">Justine Nicolao</a>. Running commit
+        <a href="https://github.com/JNicolao/clearway/tree/{{commit}}">{{commit-short}}</a> of the
+        archived repository, unmodified. Nothing you do here leaves this tab.
+      </p>
+    </footer>
+    <script type="application/json" id="initial">
+      {{data}}
+    </script>
+  </body>
+</html>

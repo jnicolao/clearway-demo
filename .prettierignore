@@ -1,0 +1,5 @@
+dist/
+.cache/
+vendor/
+package-lock.json
+tests/fixtures/

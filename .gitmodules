@@ -1,0 +1,3 @@
+[submodule "vendor/clearway"]
+	path = vendor/clearway
+	url = https://github.com/JNicolao/clearway.git

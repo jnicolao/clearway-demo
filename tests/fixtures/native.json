@@ -1,0 +1,877 @@
+{
+  "recordedWith": {
+    "python": "3.12.14",
+    "pillow": "12.3.0",
+    "platform": "Darwin arm64"
+  },
+  "cases": [
+    {
+      "settings": {
+        "seed": 1,
+        "defects": true,
+        "damage": 0,
+        "severity": 0.5
+      },
+      "steps": [],
+      "files": {
+        "bill_of_lading.json": "7951a728b8435fea558ae6429f90cc837074f14315ecf94db9f1da0dfaa6e585",
+        "bill_of_lading.png": "1240x1754:74f404867d8890dc36f78d90e74d640bacae37737b159defc990c38f81a648bb",
+        "discrepancies.json": "33606a4f84a75ad6edaf9a341c467fb26ad93381e177c8a29d02c45243c1d4e8",
+        "invoice.json": "48dc6a0710e791b131b3f59c40e069e4b4afb72a592759bc2ee8da98241388b0",
+        "invoice.png": "1240x1754:be6b8b7b0ee31b50418077cf36beaeaf5440d1f8a573c5eb52ec66d14905af3d",
+        "packing_list.json": "c9a01656f2818357ad19c64575a1ecef92ead2e877f97a9da85e462da897299a",
+        "packing_list.png": "1240x1754:30c9aa75ef5ff611c405a7d0e2b68624cb40d906d8df1de0077b116f1758647a",
+        "shipment.json": "15bd0180f760c9fe8d39211d7afa17071122ad317800e6a9b7f97fe6c81bbaa9"
+      }
+    },
+    {
+      "settings": {
+        "seed": 1,
+        "defects": true,
+        "damage": 2,
+        "severity": 0.5
+      },
+      "steps": [
+        "stamp",
+        "perspective"
+      ],
+      "files": {
+        "bill_of_lading.json": "54ff4416b54e875fbabe7666b5dfe97ac917cba0a216d9e4ac1eae0103dab51c",
+        "bill_of_lading.png": "1240x1754:7566cd01cbdfdaabe0ebcc307df5cf575f3a02f48c055dfe12f1851911f70b10",
+        "discrepancies.json": "33606a4f84a75ad6edaf9a341c467fb26ad93381e177c8a29d02c45243c1d4e8",
+        "invoice.json": "61a6fd95be58ec5816483bb7175cb90aa9df135d2d1b10b270b75cf4687e3db8",
+        "invoice.png": "1240x1754:7f143d6286bd6b7fc8bb990c4dee14969d463e1ac69a1a1f46d2cbd59758c583",
+        "packing_list.json": "84ff07701b1b711cb7d1a88a2407630c18bcb3e2bc173d2b1fcc80fc4c9cdb49",
+        "packing_list.png": "1240x1754:148af6578b5932d04b9678c3457c546496aefaf95ddb8f7ae5cb4e8635c3bb65",
+        "shipment.json": "15bd0180f760c9fe8d39211d7afa17071122ad317800e6a9b7f97fe6c81bbaa9"
+      }
+    },
+    {
+      "settings": {
+        "seed": 1,
+        "defects": false,
+        "damage": 3,
+        "severity": 0.6
+      },
+      "steps": [
+        "stamp",
+        "exposure",
+        "speckle"
+      ],
+      "files": {
+        "bill_of_lading.json": "4f548323a506ab7d3263519e386badec046893a8bbeef59d19fbbc8f9bcc1a1c",
+        "bill_of_lading.png": "1240x1754:4abcfb2d1854fdf7a63f4b0c77f16335c3ff101934b17d30fd16f5793377e9f8",
+        "discrepancies.json": "64f6b38d659e216f9dbf7b0c53c0073b043de6780c57bbb7178705a12e4dbea3",
+        "invoice.json": "d1038637ce8a4e6fb2f8cb2a6b7b25c3d0410e28eda42acd7a48b4e7d733dff1",
+        "invoice.png": "1240x1754:81f1ed70959bfc3b3a3a2925ea570cbb159fcc90795ffbf598ee951a7e6e315f",
+        "packing_list.json": "f80f02a63645a0ee6e906be8b340e3a33a157a03b8216af4c1558988aec201b3",
+        "packing_list.png": "1240x1754:dc5ef1fc90f1cd1eb58aa013321d865928a3cc84cd02358e065d5da53c5ea360",
+        "shipment.json": "15bd0180f760c9fe8d39211d7afa17071122ad317800e6a9b7f97fe6c81bbaa9"
+      }
+    },
+    {
+      "settings": {
+        "seed": 1,
+        "defects": true,
+        "damage": 4,
+        "severity": 1
+      },
+      "steps": [
+        "stamp",
+        "perspective",
+        "rotate",
+        "jpeg"
+      ],
+      "files": {
+        "bill_of_lading.json": "df1f759783da13d839ee4f5ba995571970b09f8b23c75704116d99484998e0fa",
+        "bill_of_lading.png": "1578x1974:9522a9512738eb0aa2f36d14c347bfa943a642441c03f3cffebf7086bdbbe5af",
+        "discrepancies.json": "33606a4f84a75ad6edaf9a341c467fb26ad93381e177c8a29d02c45243c1d4e8",
+        "invoice.json": "fe5f11989be14359ce176f0944174f9c2c2be50df02c6a64ad6dfdde24e8b0fd",
+        "invoice.png": "1578x1974:aac001c7245756a71701b7aba0297be43232f5fa1de4997d68b5a68a51efbc29",
+        "packing_list.json": "06d0b3dcd01db6300edc3f3c3f06cbb21ca9c883e50cb1ba2657494717e225ca",
+        "packing_list.png": "1578x1974:5e646eae822a7d8c9204ff55fb2e77862f778928ca045eff5d41110b78360909",
+        "shipment.json": "15bd0180f760c9fe8d39211d7afa17071122ad317800e6a9b7f97fe6c81bbaa9"
+      }
+    },
+    {
+      "settings": {
+        "seed": 2,
+        "defects": true,
+        "damage": 0,
+        "severity": 0.5
+      },
+      "steps": [],
+      "files": {
+        "bill_of_lading.json": "9e5592cbe2043bc07dbb2e975132fd520cc2536eaf9ed768ac40fe35acd4312f",
+        "bill_of_lading.png": "1240x1754:0613a873ea64d1b00f08262052effe53033e51049e53fa679bc7302865e73a47",
+        "discrepancies.json": "87aee4404bb302227abdfbf1caaf1e3ca22dba5f373fb5326d7858f6a0b14bc4",
+        "invoice.json": "b4de3b8f81cc15f02d1024f015a17367fc755f6483776d70e1eeaa2624d8c4a1",
+        "invoice.png": "1240x1754:8414422b36c3f23cab3eab7e81e2272dd74d66c473dbfe2ce16addf51724d458",
+        "packing_list.json": "f54867c9fd1038faddb0b8817b4f2ca7fc8fd556c721c5fc4dfbe9371a041c03",
+        "packing_list.png": "1240x1754:a224b8f142723dfc70fce5ccdd3a9985d28e4a8e0d1307e497e568d5ad5a65b3",
+        "shipment.json": "41b6f46689873c4e86e1a52c21ab9e91028f48bcd20b89792a6d626d4d51cb87"
+      }
+    },
+    {
+      "settings": {
+        "seed": 2,
+        "defects": true,
+        "damage": 2,
+        "severity": 0.5
+      },
+      "steps": [
+        "exposure",
+        "blur"
+      ],
+      "files": {
+        "bill_of_lading.json": "c55b241aa84f5868afa75a983b2c9698091745d59018d779cf58d2c99b208705",
+        "bill_of_lading.png": "1240x1754:adf9c1da1fc5dd089bd7ce027259dd3e666ab0156f13673a2b26641605b3d59c",
+        "discrepancies.json": "87aee4404bb302227abdfbf1caaf1e3ca22dba5f373fb5326d7858f6a0b14bc4",
+        "invoice.json": "ba767be18c11f72297555006aa7eaa3f3e1d3da32f6d8456075eed742230bd30",
+        "invoice.png": "1240x1754:ff157fb983eb051dd721da7c386548d68b7b56f398ce5b78c6dac422ebad9731",
+        "packing_list.json": "2be759a318fe3a8d2925ad8631515d48adf28f3f8a4593968b645155bd89c6a5",
+        "packing_list.png": "1240x1754:85d934d30225ccf2089fa83f9f1bc322314e208816a14470dd2d11e0aacccf7c",
+        "shipment.json": "41b6f46689873c4e86e1a52c21ab9e91028f48bcd20b89792a6d626d4d51cb87"
+      }
+    },
+    {
+      "settings": {
+        "seed": 2,
+        "defects": false,
+        "damage": 3,
+        "severity": 0.6
+      },
+      "steps": [
+        "blur",
+        "perspective",
+        "speckle"
+      ],
+      "files": {
+        "bill_of_lading.json": "41d19ac152827e913e91a31a9a464a7fd7bc9d7f5f52478509247ceed261bf4b",
+        "bill_of_lading.png": "1240x1754:75f695cd66616260d37396728ebf3f683cf24947cfa4182b7943c2b844353113",
+        "discrepancies.json": "64f6b38d659e216f9dbf7b0c53c0073b043de6780c57bbb7178705a12e4dbea3",
+        "invoice.json": "d1014fe5c386dc46525d5701894f63f0cf8c6d53b6cc4638df08ebe0dcbc0ad6",
+        "invoice.png": "1240x1754:59a79c7064dfbca4814dba777fb8b77096c598ba94529f00fc834e194bfcb427",
+        "packing_list.json": "990b3f4c1dc7712a21a53280a7d6956745782a7be273d44b134706a5fab7be68",
+        "packing_list.png": "1240x1754:d8d02f9fd73bfc306a81c0860aebef68055f981859417fd37a7632026b7a0b42",
+        "shipment.json": "41b6f46689873c4e86e1a52c21ab9e91028f48bcd20b89792a6d626d4d51cb87"
+      }
+    },
+    {
+      "settings": {
+        "seed": 2,
+        "defects": true,
+        "damage": 4,
+        "severity": 1
+      },
+      "steps": [
+        "exposure",
+        "blur",
+        "bilevel",
+        "jpeg"
+      ],
+      "files": {
+        "bill_of_lading.json": "af13e252b64276bf16c8e4d86d5544fa726634c65cc0bb8647a7d67b65f21bea",
+        "bill_of_lading.png": "1240x1754:2ba97ccff6b87e4c1427a557c4a14a03efbedc6333aca3ae7788a7174a150c40",
+        "discrepancies.json": "87aee4404bb302227abdfbf1caaf1e3ca22dba5f373fb5326d7858f6a0b14bc4",
+        "invoice.json": "f717c9eaa3c4583a41323f268c97bff82291a6ce7b038f7022720a81297d86dc",
+        "invoice.png": "1240x1754:11b6fa19d32ae3df06b3a016f2b1c2a6fee6995a1cf5dc4e480dc83ca3b41eec",
+        "packing_list.json": "4e63e5cc0646146890f6a7807564083b2d63d407bf1a689c5f75025c3e55b36f",
+        "packing_list.png": "1240x1754:be9f79a217f0994649f0cb5d08a86f9fd0e3771ff490c9c8ae6fab904542f308",
+        "shipment.json": "41b6f46689873c4e86e1a52c21ab9e91028f48bcd20b89792a6d626d4d51cb87"
+      }
+    },
+    {
+      "settings": {
+        "seed": 3,
+        "defects": true,
+        "damage": 0,
+        "severity": 0.5
+      },
+      "steps": [],
+      "files": {
+        "discrepancies.json": "8f206a77ea21de4972a448cd25060b04a191249819aa8f93b97989928e4a3b62",
+        "invoice.json": "1ee2f3a3eb8d5260d49168a155671ccc371be738f562ca15675e4921b5f19485",
+        "invoice.png": "1240x1754:5375aeb547500f4fa08739102465ec82a09f1792b1349160690b31cf12122bf7",
+        "packing_list.json": "b2d26755edf35aae4e4894c92afbeb8cabc1cd2fc3bc95981f2f4343c5e56f24",
+        "packing_list.png": "1240x1754:9797e770c0ae81795d854b7c71671d1ff71d0b4932bdaf77a1fc0a3d90de6094",
+        "shipment.json": "9fd3be4087f1ef732644e4c961f38b65389603bc4045b5eb9259386e3d700403"
+      }
+    },
+    {
+      "settings": {
+        "seed": 3,
+        "defects": true,
+        "damage": 2,
+        "severity": 0.5
+      },
+      "steps": [
+        "crop",
+        "bilevel"
+      ],
+      "files": {
+        "discrepancies.json": "8f206a77ea21de4972a448cd25060b04a191249819aa8f93b97989928e4a3b62",
+        "invoice.json": "8c596a0ccd8e4bdb1adac49f54c3d5c17bb904c5ef02a3fcbba37882f0628972",
+        "invoice.png": "1204x1720:abf48500426b1671526dd238ee9135afc5de7039c02b9f3336b6b1a97f091b88",
+        "packing_list.json": "9a674b8731cce1760ce5f03c5574b1d8b87863539ffb76ceab735531f0976105",
+        "packing_list.png": "1199x1739:55b69be81c5c1ec83ccda0387446e7360591113c76eb4076970b9c38753f67d3",
+        "shipment.json": "9fd3be4087f1ef732644e4c961f38b65389603bc4045b5eb9259386e3d700403"
+      }
+    },
+    {
+      "settings": {
+        "seed": 3,
+        "defects": false,
+        "damage": 3,
+        "severity": 0.6
+      },
+      "steps": [
+        "speckle",
+        "blur",
+        "crop"
+      ],
+      "files": {
+        "bill_of_lading.json": "982bb12eb32190f22c33551316698b6a5eed3c379e3ebca13ee29ad89a999efa",
+        "bill_of_lading.png": "1197x1708:a6650e61edf349a0d2f1338c8561ef4c86e8fde27274745f03bd876a8b54817c",
+        "discrepancies.json": "64f6b38d659e216f9dbf7b0c53c0073b043de6780c57bbb7178705a12e4dbea3",
+        "invoice.json": "a9fcea24e5da612d6af854d7a889ba97fa4d2433319870bd7c5963cb74ced4c9",
+        "invoice.png": "1206x1676:e110259e0067ca3a41f4398f85dda1c4be286d7f737805285cc7e7f4e8294bfb",
+        "packing_list.json": "bed641921421757153e89a05fb2faf5f075c9d004e82dba5249d3f95e99191e1",
+        "packing_list.png": "1199x1722:41fea51ed5a7b392021fd8c6bd900ab21dab06a4c97045c1f4dd74dcf993b456",
+        "shipment.json": "9fd3be4087f1ef732644e4c961f38b65389603bc4045b5eb9259386e3d700403"
+      }
+    },
+    {
+      "settings": {
+        "seed": 3,
+        "defects": true,
+        "damage": 4,
+        "severity": 1
+      },
+      "steps": [
+        "crop",
+        "bilevel",
+        "stamp",
+        "exposure"
+      ],
+      "files": {
+        "discrepancies.json": "8f206a77ea21de4972a448cd25060b04a191249819aa8f93b97989928e4a3b62",
+        "invoice.json": "3501c2b85655f5ddbd3fcac7c646760cf9178281a72ff5aafa283d24cce0eace",
+        "invoice.png": "1191x1625:de8203fc62d903197f5b1554f9ed4398cad669af1f24e1571381554234ff8daf",
+        "packing_list.json": "f38c74c68a8567fe20814fe2eb5fa03ed301a6c53d396897eb9e2e065c3d674f",
+        "packing_list.png": "1190x1661:c7b4647f62b81d686521ff0fa73ab4d55b7eebbdc3973b81eb469e4b5c690ff6",
+        "shipment.json": "9fd3be4087f1ef732644e4c961f38b65389603bc4045b5eb9259386e3d700403"
+      }
+    },
+    {
+      "settings": {
+        "seed": 5,
+        "defects": true,
+        "damage": 0,
+        "severity": 0.5
+      },
+      "steps": [],
+      "files": {
+        "bill_of_lading.json": "e4dc68d4118840d9c6b94d40aefba820cc14609b820852d47db82a72f0a4c72c",
+        "bill_of_lading.png": "1240x1754:b2d57f4a49d06d57513cfd7f4bd5d44cf0ad322c983a185d1b11abbd62621805",
+        "discrepancies.json": "a105548b4d1e55c2d27421dffd4f274ee7f04b0bfaf20c0cd580084bd6a0e1bd",
+        "invoice.json": "4f0e416f8718e1933c4cda963f4776fc18ba0cb9c1b22bf1b301007f3dbb2566",
+        "invoice.png": "1240x1754:c229e5ec27428087be755493a1292cad6bac71c24de224bc5136dba8b255a0b6",
+        "packing_list.json": "ac37fcfa278cbcb8b97e5fd9d750cfb1bcba673f03e160d0952caa3ddb187106",
+        "packing_list.png": "1240x1754:27f17b56d144b84d9db615cfdf283c12cc31ea807e3787672eccd48be58eecfd",
+        "shipment.json": "8782d86d41eb2ce080b4a6b4ad63bbdbb0b81aedd0c28bd927bd5c8be36ee6d7"
+      }
+    },
+    {
+      "settings": {
+        "seed": 5,
+        "defects": true,
+        "damage": 2,
+        "severity": 0.5
+      },
+      "steps": [
+        "speckle",
+        "perspective"
+      ],
+      "files": {
+        "bill_of_lading.json": "e5c8e7880ada8a3a0b9b683af2e961c17dc9a65ecae4ffe3ac05705052c7409c",
+        "bill_of_lading.png": "1240x1754:e282f87c7991a82dd7b9bb01e41161f745da2da5aed1e191a86e6328842ee77e",
+        "discrepancies.json": "a105548b4d1e55c2d27421dffd4f274ee7f04b0bfaf20c0cd580084bd6a0e1bd",
+        "invoice.json": "2a158643fc65d46fe02b7dc63151ac3d1369ffeb5f109033d4842241f338b97b",
+        "invoice.png": "1240x1754:4817def7bff131ed954b143a7b1e463a49845b7824205bcc6d34703e47c0970b",
+        "packing_list.json": "841d4411307d404ae5650dfe69350917d27a64e00b253727016b2281caf1b1b7",
+        "packing_list.png": "1240x1754:b0355d83712ff62626497bfee6b40c224331cb1972e69361b23cfc34fd687554",
+        "shipment.json": "8782d86d41eb2ce080b4a6b4ad63bbdbb0b81aedd0c28bd927bd5c8be36ee6d7"
+      }
+    },
+    {
+      "settings": {
+        "seed": 5,
+        "defects": false,
+        "damage": 3,
+        "severity": 0.6
+      },
+      "steps": [
+        "exposure",
+        "blur",
+        "rotate"
+      ],
+      "files": {
+        "bill_of_lading.json": "baf2059ac91f8f938d7b1f0c595dacf7321b832f9d1edc69dbe656ca7ddab3f8",
+        "bill_of_lading.png": "1452x1896:4bf09e7557bd86ce67382a09894d4785889a1b2208db9c8e11cd4e67bea0b45e",
+        "discrepancies.json": "64f6b38d659e216f9dbf7b0c53c0073b043de6780c57bbb7178705a12e4dbea3",
+        "invoice.json": "fc5a5cdc6723fb05f5e31bec196f78585d5223779576f2b6147d092aa7379db4",
+        "invoice.png": "1452x1896:2e469a371bb6e947a340d9d4bc6de2d23eb4410f3d63a9712f3d837dce3ce4b6",
+        "packing_list.json": "4838f4fc9230444db5e476a6dd365efe145b0ec831a629f3ea64f1db40e988ef",
+        "packing_list.png": "1452x1896:b9ff3cfd32eded00ae6a48e8ea0ca5b18739aaf6836296039a4fe6b8d84980ff",
+        "shipment.json": "8782d86d41eb2ce080b4a6b4ad63bbdbb0b81aedd0c28bd927bd5c8be36ee6d7"
+      }
+    },
+    {
+      "settings": {
+        "seed": 5,
+        "defects": true,
+        "damage": 4,
+        "severity": 1
+      },
+      "steps": [
+        "speckle",
+        "perspective",
+        "jpeg",
+        "crop"
+      ],
+      "files": {
+        "bill_of_lading.json": "0e14e66b66e63d96b414a4de8d5555558510beed82d9ee2dcd8fff2907c2d364",
+        "bill_of_lading.png": "1141x1635:4332816bd21a10b1cbbc95e3b8810188cc36e8eff12735120a6259ee983c4c82",
+        "discrepancies.json": "a105548b4d1e55c2d27421dffd4f274ee7f04b0bfaf20c0cd580084bd6a0e1bd",
+        "invoice.json": "5bd485190423b0fce3da48245ee8c61764509476665399abf6b7187c33e4889f",
+        "invoice.png": "1209x1723:a634ed3dc4fbe64c7f98bbd763e415871bb707e1e18aa795632ad907a19c7b73",
+        "packing_list.json": "e49f7411a9ab8dcd66ee7ee8f2d83f31b627384e6f277d25d6013e8ae3960e9d",
+        "packing_list.png": "1198x1699:7746e8a8eb856306f868e8f6ea5f256215dde0c11d83522968789f3d43bb9f2c",
+        "shipment.json": "8782d86d41eb2ce080b4a6b4ad63bbdbb0b81aedd0c28bd927bd5c8be36ee6d7"
+      }
+    },
+    {
+      "settings": {
+        "seed": 7,
+        "defects": true,
+        "damage": 0,
+        "severity": 0.5
+      },
+      "steps": [],
+      "files": {
+        "discrepancies.json": "ef664788d5aaf08704a9bae539a3e8147b2d6401d120f71b840a8c1d2d3547e8",
+        "invoice.json": "fb02b4b1f67a8a4a03e9b4d1826640e70864987045017e756293c91117da2dda",
+        "invoice.png": "1240x1754:dc1e2c8e9580402795c00f099f482af585cc3936770dd8a31b432ac17ed2a1b9",
+        "packing_list.json": "6b78482b34f6ab9b6758ef954957b94637b6ea8c3a256e22f3463dc9eb708c01",
+        "packing_list.png": "1240x1754:e04e63aa9d5416f71715b5e719e897e97f521d3391b4225dc9df98ecab25fff9",
+        "shipment.json": "c7a84956bdfb62817a8626ee249ef50f69aae7116e066139122eddfca1b0d57b"
+      }
+    },
+    {
+      "settings": {
+        "seed": 7,
+        "defects": true,
+        "damage": 2,
+        "severity": 0.5
+      },
+      "steps": [
+        "rotate",
+        "perspective"
+      ],
+      "files": {
+        "discrepancies.json": "ef664788d5aaf08704a9bae539a3e8147b2d6401d120f71b840a8c1d2d3547e8",
+        "invoice.json": "86ae9a7aec6de26204a38b02d3ea1d5c76f5488d9577c70dd9d83f660b805d8f",
+        "invoice.png": "1418x1876:e129bb3bd0aedb056e92d2cae3c42c26959062f5671ddbdb7d8f7ba1c168f729",
+        "packing_list.json": "74fab377afe6877128bc7c01cda72e2e3287201d538ce42e8f99976778fdee2a",
+        "packing_list.png": "1418x1876:c420bedeef639f76c8253e05dda2b02c4bc284030339a26091cde4925ab304a0",
+        "shipment.json": "c7a84956bdfb62817a8626ee249ef50f69aae7116e066139122eddfca1b0d57b"
+      }
+    },
+    {
+      "settings": {
+        "seed": 7,
+        "defects": false,
+        "damage": 3,
+        "severity": 0.6
+      },
+      "steps": [
+        "rotate",
+        "jpeg",
+        "blur"
+      ],
+      "files": {
+        "bill_of_lading.json": "e6e8964a9105ae1213235b329f5d8095b74360b27a15460451435b804110cfb2",
+        "bill_of_lading.png": "1452x1896:435568f7d65cb419bd19dd2b892667e8b52888f1720b97fd6a4e1975377a56c7",
+        "discrepancies.json": "64f6b38d659e216f9dbf7b0c53c0073b043de6780c57bbb7178705a12e4dbea3",
+        "invoice.json": "5a3a07ac30cdf5c35b852e8b6e9cfb734670cd9b04c4ff36444b43274ef82fc5",
+        "invoice.png": "1452x1896:77f3f22fe20dfcd68de4e401cd972d83636418afbc931a5bcd4f1a8250006c11",
+        "packing_list.json": "c6405a6c2c20ec4979980c7b0aacd0c996fc9d6b92fe759d34e6b5cb25fa66ed",
+        "packing_list.png": "1452x1896:777c52bec4a5f56a4435987dde9f6a57e9a3f25f47b0ba526a4b9fd06f437b9f",
+        "shipment.json": "c7a84956bdfb62817a8626ee249ef50f69aae7116e066139122eddfca1b0d57b"
+      }
+    },
+    {
+      "settings": {
+        "seed": 7,
+        "defects": true,
+        "damage": 4,
+        "severity": 1
+      },
+      "steps": [
+        "rotate",
+        "perspective",
+        "speckle",
+        "exposure"
+      ],
+      "files": {
+        "discrepancies.json": "ef664788d5aaf08704a9bae539a3e8147b2d6401d120f71b840a8c1d2d3547e8",
+        "invoice.json": "03ea25302173c9a277448f7a5673f558a8fc1a342caca65db778f7a2420e5dbe",
+        "invoice.png": "1578x1974:3e7c4a2e72815c603cc9d4a3b36766cde9bd1b85fdbc87cf8e377df04343a149",
+        "packing_list.json": "2c5ce777477568a22375dcab8007b4dd742156f176d122e2a5829ea3a6bc294a",
+        "packing_list.png": "1578x1974:9b1f963a9b3b9837c046c0a534013c43cf97977d8bf8fd6f6680b8a4228da643",
+        "shipment.json": "c7a84956bdfb62817a8626ee249ef50f69aae7116e066139122eddfca1b0d57b"
+      }
+    },
+    {
+      "settings": {
+        "seed": 11,
+        "defects": true,
+        "damage": 0,
+        "severity": 0.5
+      },
+      "steps": [],
+      "files": {
+        "bill_of_lading.json": "c49d31b3dc53f2281433ddc14af352a71fa72ffd12056be4339e2cd5285f9550",
+        "bill_of_lading.png": "1240x1754:639b05b6b9338f71ec709064f7f64c9bddb1f4ace03af6a8d4bf0ae705f4c721",
+        "discrepancies.json": "0553648c6d84265efba8f0041b0d7f435de4d984ec83a0ea018b58e8af1c24da",
+        "invoice.json": "4d62a4a20eb2ba202b09b221bcd2682cb5c8fa4fec963f1189754340cdb65665",
+        "invoice.png": "1240x1754:db8792eee76d4a0e81f2db749eaa2e2127cc86da56e0dc99b1811337cc56cbeb",
+        "packing_list.json": "d8c966fe2dc9d3af788b1255ca6187595372d9033dd0d4087460725a80abcf9f",
+        "packing_list.png": "1240x1754:9eb390aa3ad1c2a5d446263857e2f0e2680927ba8ccc51228cafeb7d8ac23430",
+        "shipment.json": "7231cf34150f92abe37b1c1e3272de343d21bdb3fe8f810040207b88fc1f7918"
+      }
+    },
+    {
+      "settings": {
+        "seed": 11,
+        "defects": true,
+        "damage": 2,
+        "severity": 0.5
+      },
+      "steps": [
+        "speckle",
+        "crop"
+      ],
+      "files": {
+        "bill_of_lading.json": "d1f23b2a29f2f9b068a3d56564efb2f26e001632238bb7c2e6b5bb6b873586ea",
+        "bill_of_lading.png": "1206x1685:464848bdb25eceacb8fb18c38b8dcb4faa5d2d65b0e37ff3be5283d5b79e1c0c",
+        "discrepancies.json": "0553648c6d84265efba8f0041b0d7f435de4d984ec83a0ea018b58e8af1c24da",
+        "invoice.json": "5f177c875745fc1ac2f185eba7b9b792c5c2b1409ccaf3941330e9b1c2942323",
+        "invoice.png": "1203x1732:7be15eb657d2fe1030e61db860d6c602e2ccd83a0cfcc7e8661fb18300127daf",
+        "packing_list.json": "9b2c82a32deeb335a0bd16b9e42837cdc3e53d7271701192f12dfb50da658230",
+        "packing_list.png": "1201x1738:27f93fe9415c1bb0a7561acdc1513da38449c2656842372b80bd2e9639c76b06",
+        "shipment.json": "7231cf34150f92abe37b1c1e3272de343d21bdb3fe8f810040207b88fc1f7918"
+      }
+    },
+    {
+      "settings": {
+        "seed": 11,
+        "defects": false,
+        "damage": 3,
+        "severity": 0.6
+      },
+      "steps": [
+        "bilevel",
+        "speckle",
+        "rotate"
+      ],
+      "files": {
+        "bill_of_lading.json": "2703aa10d763c42feaa6a5d6973b1e47bc6b3440f5884ef0c4d7510e3d8233c3",
+        "bill_of_lading.png": "1452x1896:7ad9409830cdc142af009cb85823f5a475771bfbf8d19361af5c777128c8f46f",
+        "discrepancies.json": "64f6b38d659e216f9dbf7b0c53c0073b043de6780c57bbb7178705a12e4dbea3",
+        "invoice.json": "612947436eb8790c0b908e7543a348f8e7b59290b75f428ff9437bb004c0f856",
+        "invoice.png": "1452x1896:d4911730ac403aaba79ee4a75e3ca3329e566ad4ce3a06b819a63137fa6f6121",
+        "packing_list.json": "26e8b586fbeaa71e5e0ff70776fd3afcf14e6d18ad5c20c767a7e38b5828050b",
+        "packing_list.png": "1452x1896:f9b1188ff65fb0d6b6f3364b49801721fdf1e3e969744f484374eee5f3b790f4",
+        "shipment.json": "7231cf34150f92abe37b1c1e3272de343d21bdb3fe8f810040207b88fc1f7918"
+      }
+    },
+    {
+      "settings": {
+        "seed": 11,
+        "defects": true,
+        "damage": 4,
+        "severity": 1
+      },
+      "steps": [
+        "speckle",
+        "crop",
+        "perspective",
+        "jpeg"
+      ],
+      "files": {
+        "bill_of_lading.json": "2095744afbefb619cbc1f48eca61c991ce1aca46ed691f67380530aab68fcbd6",
+        "bill_of_lading.png": "1189x1699:3d81e0be13b96e4b33f6b7681536bf8e7fbe12d6cc160b20470ce4dad1aa7f78",
+        "discrepancies.json": "0553648c6d84265efba8f0041b0d7f435de4d984ec83a0ea018b58e8af1c24da",
+        "invoice.json": "9b28d80212e4d3434a14a233df8921dd53c6d4e21af2bc23f36aa6c25e14cfc1",
+        "invoice.png": "1225x1661:21f9e623915c4f7810acb42916105bdd43c868947dae97730f34088a0646d244",
+        "packing_list.json": "4a13fa0b82461aae4e7158ddf3405f5e59ccb3671dee8a380d8517c778ec9974",
+        "packing_list.png": "1205x1668:ffbb9a511d46f886698e94e812ba2eadb459bd281493048055652e9f697dc3ae",
+        "shipment.json": "7231cf34150f92abe37b1c1e3272de343d21bdb3fe8f810040207b88fc1f7918"
+      }
+    },
+    {
+      "settings": {
+        "seed": 23,
+        "defects": true,
+        "damage": 0,
+        "severity": 0.5
+      },
+      "steps": [],
+      "files": {
+        "bill_of_lading.json": "ac1bba4458c68771bc7fe3e1e459b016451254923ddd122a0368aad1eb1a396b",
+        "bill_of_lading.png": "1240x1754:fb9b66420b155d8177b4e089f7cff444941d5ccb524e98cc162175cb3d384ef1",
+        "discrepancies.json": "a9268f41bec5553109eacd9b88426cf3013a5468508a7587aa7ee9134b5a018c",
+        "invoice.json": "c84642098de27d51a644be1957aa62dfc7539827ad45d9204536d996b9768b89",
+        "invoice.png": "1240x1754:cbbe754842caddb38b75729d35160a0b795d14cc091223c00273982a3f84b7a2",
+        "packing_list.json": "197f98ca57d5af13dcc3ba14e156e5881a84f5257b0ed1f3b4cdaf09c690b58f",
+        "packing_list.png": "1240x1754:cf6e8aa6e1a5e9df4587449afdc09b3ea2e2d5079145c53e10ba88f0f2cdb15b",
+        "shipment.json": "6dbe4d441eeecb1f141e395659dfdc366c649aac930e30ba4090d3e072d413e8"
+      }
+    },
+    {
+      "settings": {
+        "seed": 23,
+        "defects": true,
+        "damage": 2,
+        "severity": 0.5
+      },
+      "steps": [
+        "rotate",
+        "speckle"
+      ],
+      "files": {
+        "bill_of_lading.json": "c39e0e49e364c7913e9d101d7e308c1d07bf40095f059bab8c8cdb57530c321b",
+        "bill_of_lading.png": "1418x1876:19913ea26804e0643c0bb1a118912ae755be6dbf5807068395f867a1a1471659",
+        "discrepancies.json": "a9268f41bec5553109eacd9b88426cf3013a5468508a7587aa7ee9134b5a018c",
+        "invoice.json": "3df484ec670065d70cba3559cb08e51efbecfb8e11ac08201424532299da581b",
+        "invoice.png": "1418x1876:5ac6a608a0bd929bfe0ecfab21fc0bbb1dad914b89c1f82f9fb914f79a83aa9e",
+        "packing_list.json": "a283e144fb0fd1e0e6bf6c90f576d3b94247938e8d4ab43a0a78f34444342050",
+        "packing_list.png": "1418x1876:d8d2275242014678ccd1429cb4700d2c8719f7ae10e6a65e621d020cfecce53c",
+        "shipment.json": "6dbe4d441eeecb1f141e395659dfdc366c649aac930e30ba4090d3e072d413e8"
+      }
+    },
+    {
+      "settings": {
+        "seed": 23,
+        "defects": false,
+        "damage": 3,
+        "severity": 0.6
+      },
+      "steps": [
+        "speckle",
+        "blur",
+        "crop"
+      ],
+      "files": {
+        "bill_of_lading.json": "9d42df0b1715b1238d7dca38685bd43ad00e94c4a31aba4c3eacd0321079f859",
+        "bill_of_lading.png": "1216x1715:6a034578f453971a90bd66a16cb766ca1547e019adb7f53bf570c6f945483f6d",
+        "discrepancies.json": "64f6b38d659e216f9dbf7b0c53c0073b043de6780c57bbb7178705a12e4dbea3",
+        "invoice.json": "9077cc27ae72bcca608a5c600e8d5e0545c18099d20c827f3700fb27f8064aaa",
+        "invoice.png": "1208x1716:56180b5d515690089a5ec5ee1da382c4ab0b9b1675cf8edeebc00b587c388f3d",
+        "packing_list.json": "78cc8cdd9135cb3458042fb7306cea992296e0bc4b416e86179045e8c8979eba",
+        "packing_list.png": "1237x1733:982cebdb7738b235f1155b5bf438e7d64b65773bb8f6a2a22075eca183777a74",
+        "shipment.json": "6dbe4d441eeecb1f141e395659dfdc366c649aac930e30ba4090d3e072d413e8"
+      }
+    },
+    {
+      "settings": {
+        "seed": 23,
+        "defects": true,
+        "damage": 4,
+        "severity": 1
+      },
+      "steps": [
+        "rotate",
+        "speckle",
+        "blur",
+        "bilevel"
+      ],
+      "files": {
+        "bill_of_lading.json": "1d78428bebecb1dc5ed6aaa9ff9f1186c596538b48091bd3f4f9a16869e340e6",
+        "bill_of_lading.png": "1578x1974:59d665eb9743bc192d1a57ed0db229e266d488c35dadae426de71da1c15d4fc9",
+        "discrepancies.json": "a9268f41bec5553109eacd9b88426cf3013a5468508a7587aa7ee9134b5a018c",
+        "invoice.json": "acf73e17639cc7d309624fb99e39a71a71436c312866c1efbb74ab8102cecde8",
+        "invoice.png": "1578x1974:6bd3a451f020438aaa77626c72fda908ee466997cf34d59ed58240dbe9ff8fda",
+        "packing_list.json": "61e2429c1a17209cafb65b38cf670bf399b669088ddffc3e6a2076c521ea5c5d",
+        "packing_list.png": "1578x1974:80c713205b54816b9ce4ad5d04c057c3715bd76c94f5c51f0c8e08c59c3a6931",
+        "shipment.json": "6dbe4d441eeecb1f141e395659dfdc366c649aac930e30ba4090d3e072d413e8"
+      }
+    },
+    {
+      "settings": {
+        "seed": 45,
+        "defects": true,
+        "damage": 0,
+        "severity": 0.5
+      },
+      "steps": [],
+      "files": {
+        "bill_of_lading.json": "30abfffdc9cdcc9655fac455880b70b75cf63f6b841adf3690814329ca46abe3",
+        "bill_of_lading.png": "1240x1754:7bf4f431fc29d8ac74b5b3f500ac0749f64dfc38a26f937c12ed28aaa130cdbf",
+        "discrepancies.json": "30747fc0fbcd2d031f97246c0d15838434ce09b562c82f21088d486801430469",
+        "invoice.json": "770669a4af2b99f574b51625c6f55daabd499e5750c7588e9bf292ead94c36d8",
+        "invoice.png": "1240x1754:e8e12e62c7c07a3f7bcb3015893c4f0a9a97735db934ef582637bf0ad9f30b1b",
+        "packing_list.json": "96cbc24b56a5ed461b9ae4b9ae4c4e92f274ef75821ebb62edbe8fb7095cafc9",
+        "packing_list.png": "1240x1754:c31b241ee67f9da92ebbbf7cf399c6b964fc30dedfa68b53496c25501d5ecc58",
+        "shipment.json": "5f32a46f08aae93bcddcea4eecf8944f4f54eada5e1708b09298b334d96f6141"
+      }
+    },
+    {
+      "settings": {
+        "seed": 45,
+        "defects": true,
+        "damage": 2,
+        "severity": 0.5
+      },
+      "steps": [
+        "perspective",
+        "jpeg"
+      ],
+      "files": {
+        "bill_of_lading.json": "2674f45f6985697f5d3651b7ef076bd86d068957750fc62df847d4f8498a5d4b",
+        "bill_of_lading.png": "1240x1754:a1d6574d9cdec7434472ee50eb0230be6424cdef19a8805bda71f58ce228e492",
+        "discrepancies.json": "30747fc0fbcd2d031f97246c0d15838434ce09b562c82f21088d486801430469",
+        "invoice.json": "6a198917c2cc3383bfc065207d608ddb398f0177bfebfcf5dbd9445ff3dabc33",
+        "invoice.png": "1240x1754:3abfe1dea648537b4eea73628750296c03449bbad25cd4c86af682aa664ff382",
+        "packing_list.json": "3bf88252e5398e226b53b1970b468ece88b48b4022958795a7e5bad82c3dc40f",
+        "packing_list.png": "1240x1754:51b361472ebb8e534b27cee79e1bab718fe5cb75cd50feb0105f401d746c4129",
+        "shipment.json": "5f32a46f08aae93bcddcea4eecf8944f4f54eada5e1708b09298b334d96f6141"
+      }
+    },
+    {
+      "settings": {
+        "seed": 45,
+        "defects": false,
+        "damage": 3,
+        "severity": 0.6
+      },
+      "steps": [
+        "rotate",
+        "blur",
+        "bilevel"
+      ],
+      "files": {
+        "bill_of_lading.json": "1aaccd3c205ae0d44243de5da01d9b6f2001b058ede54a96bfc54484d8d96c61",
+        "bill_of_lading.png": "1452x1896:b35ccd7efd2fe42ca1a3800a143afb188787ea071b7ab91b16192cafbbb258c5",
+        "discrepancies.json": "64f6b38d659e216f9dbf7b0c53c0073b043de6780c57bbb7178705a12e4dbea3",
+        "invoice.json": "4deaecc68f005faa15c6a5295e1ae8af8925f9414ae57f03946cc286204ebd03",
+        "invoice.png": "1452x1896:fa0d22121547d9d5c34f3445b9e1ed907f34a8208f4fa826ccbd8f0f64fdb06f",
+        "packing_list.json": "638561354073302759d903f80aead89a11c9ab339df8e2029b131d57850f7de3",
+        "packing_list.png": "1452x1896:b9e3331b0c085656a74b605284beca7eef304108a355cc68bc20eb213711c93c",
+        "shipment.json": "5f32a46f08aae93bcddcea4eecf8944f4f54eada5e1708b09298b334d96f6141"
+      }
+    },
+    {
+      "settings": {
+        "seed": 45,
+        "defects": true,
+        "damage": 4,
+        "severity": 1
+      },
+      "steps": [
+        "perspective",
+        "jpeg",
+        "exposure",
+        "rotate"
+      ],
+      "files": {
+        "bill_of_lading.json": "a50eb1fa7780b0dcba497664d0cf14fec39c2ca62b577ff412d14171a4ed363b",
+        "bill_of_lading.png": "1578x1974:e532cda8b0ae5d29cfa34328cae4abdafaccf2345520b6222ec1f5a95d965bf9",
+        "discrepancies.json": "30747fc0fbcd2d031f97246c0d15838434ce09b562c82f21088d486801430469",
+        "invoice.json": "46d9eb3d5422aa17ea6ba4f038111f8b3d038eeefb52587d30e6d869ff3648a8",
+        "invoice.png": "1578x1974:2a9e38dcd2a5c2312b84aa5f289caf95beb75712f3036426019e6b1a4a0d1da2",
+        "packing_list.json": "f93dfb0db68943e0fcc93393a9192b9a2ac37d408cb925f1bbc242748cdb261e",
+        "packing_list.png": "1578x1974:9786026858119a376146933064759270962a733bb7bd12142242b9048cde2f20",
+        "shipment.json": "5f32a46f08aae93bcddcea4eecf8944f4f54eada5e1708b09298b334d96f6141"
+      }
+    },
+    {
+      "settings": {
+        "seed": 92,
+        "defects": true,
+        "damage": 0,
+        "severity": 0.5
+      },
+      "steps": [],
+      "files": {
+        "bill_of_lading.json": "8da680a68cfc01bdad676ec9d45d86d0dd6d699770177a98143ee8297f8f398d",
+        "bill_of_lading.png": "1240x1754:694eff0d228f6cffb802b6312b877564aeaecc856e7fc301dbfbc82472f69747",
+        "discrepancies.json": "3adb11ee067e1f6ef38173fc9b17752fa1e785b5a83e1104f5a281908f93fd06",
+        "invoice.json": "e612dc6ba985c312704dce29f1a38f18d060194bb25ebf2c08dde14acca9c2ea",
+        "invoice.png": "1240x1754:8b6dabf9cfe04d40f46b7ff6e2ca8b76249d4951ac5c58ed0092150922370d9e",
+        "packing_list.json": "b178739c9e1f9a4ef3aa5f4dea9886d6398b1a8523cf03a1571fa4515f518da2",
+        "packing_list.png": "1240x1754:b06bcd830323b33ea6e0868b41acd13f7e64c7d4f087e468698817398a8d203b",
+        "shipment.json": "97dab629a8bb605af31e0acbcdd315c10f07a501f3b56d344e65163393892772"
+      }
+    },
+    {
+      "settings": {
+        "seed": 92,
+        "defects": true,
+        "damage": 2,
+        "severity": 0.5
+      },
+      "steps": [
+        "rotate",
+        "stamp"
+      ],
+      "files": {
+        "bill_of_lading.json": "c2e6876787c71ae696e88324e918eddde6ca666bfb7c7627ec230c7d6255d8f3",
+        "bill_of_lading.png": "1418x1876:8b12a41f86f777e52c0069a7f07fcd59d2e5db0fee83c86b7650e55c04e2001e",
+        "discrepancies.json": "3adb11ee067e1f6ef38173fc9b17752fa1e785b5a83e1104f5a281908f93fd06",
+        "invoice.json": "b58e7a6354f554908549a57cde87ffcabafcdcf84a3228542de6bcf208eb93b7",
+        "invoice.png": "1418x1876:05c1d1922dbe01e3263dd5c8ad1d9dde523ac09eb62baa7db8c33084aedc9f29",
+        "packing_list.json": "b2f9d15a2afd0cd8c323577bd92f657d9d6cb090ec16a8076c3b415e378aad1b",
+        "packing_list.png": "1418x1876:63b963462ae03852a86561a82dd2ee0fd7ae2fb2fd0a51587fe2baec3a2fba51",
+        "shipment.json": "97dab629a8bb605af31e0acbcdd315c10f07a501f3b56d344e65163393892772"
+      }
+    },
+    {
+      "settings": {
+        "seed": 92,
+        "defects": false,
+        "damage": 3,
+        "severity": 0.6
+      },
+      "steps": [
+        "stamp",
+        "perspective",
+        "speckle"
+      ],
+      "files": {
+        "bill_of_lading.json": "81e8fab1fb58f846c26f7cd2756c1a734ccbeb83e13b4cde65458c9e0376b0a7",
+        "bill_of_lading.png": "1240x1754:c61bd464575bc092e6a1fd958db24f9830394bbc663876a6602fd73ecdd1681b",
+        "discrepancies.json": "64f6b38d659e216f9dbf7b0c53c0073b043de6780c57bbb7178705a12e4dbea3",
+        "invoice.json": "10f459c2c76bb8ff38e8ec24182672fffc8f03f95b7cd131c3efed8d32af24cb",
+        "invoice.png": "1240x1754:5412e46ecebf5e87e30861deadb04d83e14121acf94894b2883657137ddbdc04",
+        "packing_list.json": "4f2109e9ed52f5429bc38bad8bb1bb0324fa762985e3af9b81c61fa122388ad1",
+        "packing_list.png": "1240x1754:a57c8d358d4347559ecf981f5a9a5147f53e2f346268d4a56cf68596615fed30",
+        "shipment.json": "97dab629a8bb605af31e0acbcdd315c10f07a501f3b56d344e65163393892772"
+      }
+    },
+    {
+      "settings": {
+        "seed": 92,
+        "defects": true,
+        "damage": 4,
+        "severity": 1
+      },
+      "steps": [
+        "rotate",
+        "stamp",
+        "speckle",
+        "jpeg"
+      ],
+      "files": {
+        "bill_of_lading.json": "f4017e243522ab7cf5f59126075e1c0e918a66c08fcf6b8c6aba20c5b7eb00aa",
+        "bill_of_lading.png": "1578x1974:22300fdd55e37fdcae9c885c5acb5a204d543a9319d9f375ff9572f5d1b82114",
+        "discrepancies.json": "3adb11ee067e1f6ef38173fc9b17752fa1e785b5a83e1104f5a281908f93fd06",
+        "invoice.json": "e79207620e7fdaa569a75f64e0b898dddcf90c2d471062bfa83066b00f085e08",
+        "invoice.png": "1578x1974:b82b4148eadc743b2479ed441cf07a3887ed5f024604f5e3065cc48794d1c142",
+        "packing_list.json": "373510eeed01302ef3881c387fb8e0219857594f3a4dcfb022f59796dc888205",
+        "packing_list.png": "1578x1974:0244cd142fc3e28151da598755daa908772099c3740ed830041637b517fcd9f7",
+        "shipment.json": "97dab629a8bb605af31e0acbcdd315c10f07a501f3b56d344e65163393892772"
+      }
+    },
+    {
+      "settings": {
+        "seed": 142,
+        "defects": true,
+        "damage": 0,
+        "severity": 0.5
+      },
+      "steps": [],
+      "files": {
+        "bill_of_lading.json": "3d395a38e504882f389ee9a9b3976c320d58ed609e50c95ab5bbddaa8b687dfe",
+        "bill_of_lading.png": "1240x1754:63f87918b97a9e89502fceb2ad7bfaae1558abb33c589ece825a60e094ab71ca",
+        "discrepancies.json": "1aae1bbdb815f5ad8df60d05e7efe92b94cbfadbdf8cd5effab7783a02a593b2",
+        "invoice.json": "1188cb699ebac1983c96bc82c7a83c010f248363ccf86cd27191003891516186",
+        "invoice.png": "1240x1754:fb08ae85197f67294764728a69d4c326174050af3835da7a20ed570df88264c2",
+        "packing_list.json": "21bc1c3d90456cd80fc39672f5bd22a2c89353462c4c27bfadbd74053b28e0c9",
+        "packing_list.png": "1240x1754:0e2152a4bc4a1663eb4c1295759571634a80b1b286397fa918d46f430b77b0e6",
+        "shipment.json": "ec6b9d52a0c28e773964d8f86bf9494c969d332a500dfc045f913b905ea794d1"
+      }
+    },
+    {
+      "settings": {
+        "seed": 142,
+        "defects": true,
+        "damage": 2,
+        "severity": 0.5
+      },
+      "steps": [
+        "rotate",
+        "exposure"
+      ],
+      "files": {
+        "bill_of_lading.json": "cf5906716a2f7a8823181fe926b32346d5ed2e0aa328626dc16b3d02320462cf",
+        "bill_of_lading.png": "1418x1876:10a5bee50d7c7910d2f09abdc7561553c6a9d09daf8d099198f5dfc66ea5687e",
+        "discrepancies.json": "1aae1bbdb815f5ad8df60d05e7efe92b94cbfadbdf8cd5effab7783a02a593b2",
+        "invoice.json": "96baf9e8cf29697ec86e409e2d6ef44bd4541d17b131dc82999d9320d7d03b94",
+        "invoice.png": "1418x1876:45eb0520f1fe52c1f03bf93c2da56bf51dfc21f97e578b9144efae36e3201f99",
+        "packing_list.json": "7e290c12bda769ef93486ae3994339344960fe923dd0ad83ab69d5ededcc97ae",
+        "packing_list.png": "1418x1876:5860a0ed63e034a80a10ac37ebd0d7d33a2d47ae849897e972ae99715937e13b",
+        "shipment.json": "ec6b9d52a0c28e773964d8f86bf9494c969d332a500dfc045f913b905ea794d1"
+      }
+    },
+    {
+      "settings": {
+        "seed": 142,
+        "defects": false,
+        "damage": 3,
+        "severity": 0.6
+      },
+      "steps": [
+        "jpeg",
+        "exposure",
+        "perspective"
+      ],
+      "files": {
+        "bill_of_lading.json": "acbe7f3b7a8a3a611094f3bcc993df2911229eae69ca0aa6d18128a4ad2602aa",
+        "bill_of_lading.png": "1240x1754:2d15070a33e7f43e88465b496d18e42b9404af522fb4f7864380d000f5160f99",
+        "discrepancies.json": "64f6b38d659e216f9dbf7b0c53c0073b043de6780c57bbb7178705a12e4dbea3",
+        "invoice.json": "74a54bae432c20132de68f89522fe660e5fa7cb538a13abb344e33f1f755bb6e",
+        "invoice.png": "1240x1754:853f3af63c7588969f9caec33ae2cf5f83d3e5748b339becc68ecb2c05481d50",
+        "packing_list.json": "86be1bb157f396e1c9eac77426a19d2fbddbde6e7e760e2f7c1d9fb4bb11f174",
+        "packing_list.png": "1240x1754:241a8ce3c779b9916a40c6541b953575fb34d8180bbc06116c2e8503ec9387be",
+        "shipment.json": "ec6b9d52a0c28e773964d8f86bf9494c969d332a500dfc045f913b905ea794d1"
+      }
+    },
+    {
+      "settings": {
+        "seed": 142,
+        "defects": true,
+        "damage": 4,
+        "severity": 1
+      },
+      "steps": [
+        "rotate",
+        "exposure",
+        "speckle",
+        "crop"
+      ],
+      "files": {
+        "bill_of_lading.json": "66737dbf41574faf17955f78f827ab08693fb92167e55e7770ed0bf8276dea10",
+        "bill_of_lading.png": "1453x1858:cf86b33bcf02f08002b0b9e3f1ecb47f0cfa3ac5a9e387688adb7fbd343cf694",
+        "discrepancies.json": "1aae1bbdb815f5ad8df60d05e7efe92b94cbfadbdf8cd5effab7783a02a593b2",
+        "invoice.json": "b73b12f861c72b46309ffbce1dcb027fecb0099ac296e435f92c4d451f822b9b",
+        "invoice.png": "1529x1933:b43f7e73010c3997af1917d672715ae951a667cbb2e70abe315fd41a8e59a919",
+        "packing_list.json": "19a25978093c65c32d2614cbc62df34dd7f1baf556ff2eaea5d34314c52be380",
+        "packing_list.png": "1506x1880:d9097b359e59efea049b82fbea6aaf1d6e703cc79db4d27964695c111a073f07",
+        "shipment.json": "ec6b9d52a0c28e773964d8f86bf9494c969d332a500dfc045f913b905ea794d1"
+      }
+    }
+  ]
+}
