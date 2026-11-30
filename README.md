@@ -2,6 +2,8 @@
 
 Clearway's synthetic trade-document generator, running in the browser.
 
+**Live: [clearway-demo-tau.vercel.app](https://clearway-demo-tau.vercel.app)**
+
 [Clearway](https://github.com/JNicolao/clearway) generates bundles of commercial
 invoices, packing lists and bills of lading that all describe one shipment, with a
 measured box for every field, labelled disagreements between the documents, and scan
